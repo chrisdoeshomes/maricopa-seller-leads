@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-17T14:02:44.754982Z",
+  "fetched_at": "2026-12-18T13:42:55.299114Z",
   "source": "Maricopa County Superior Court",
   "date_range": {
-    "start": "2026-12-10",
-    "end": "2026-12-17"
+    "start": "2026-12-11",
+    "end": "2026-12-18"
   },
   "total": 0,
   "with_address": 0,
